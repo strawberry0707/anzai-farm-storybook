@@ -88,3 +88,5 @@ https://aka.doubaocdn.com/s/nyGSuKyioJ 、https://aka.doubaocdn.com/s/424KOJXKxs
 - 每次讲故事至少画 4 张插画，按关键场面（开场/行动/转折/收尾）编排。
 - 写“地下停机库”不要画成窑洞/民居 → 画山体剖面的洞厅（木梁钢架、吊灯、通风管、机库地面标线），或方正混凝土工事大门 + 大铁门。
 - 故事出现“蓝焰喷气战机”时用锚点 `yPNO21qu5z`（跑道迎战机）/ `yD02cwaazn`（座舱俯瞰）。
+## 仓库备份
+- 全部产物（本 skill、故事 00–04、视频分镜、67 张锚点图）已备份在 GitHub：https://github.com/strawberry0707/anzai-farm-storybook （main）。新环境若本 skill 缺失，从此仓库 `skill/anzai-ink-storybook-comic/` 重新获取。
