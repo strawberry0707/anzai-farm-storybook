@@ -12,7 +12,7 @@
 | `skill/anzai-ink-storybook-comic/` | **核心技能包**（可直接安装为 Claude/Agent Skill）。`SKILL.md` 是使用说明书；`references/` 是世界观总表、场景锚点、镜头库 |
 | `stories/` | 按时间顺序排列的全部故事文本（00 → 04） |
 | `storyboards/` | 《蓝焰战机来报到》视频分镜（15s×2 段、4:3 横屏、含儿童旁白台词） |
-| `images/` | 全部 67 张锚点/场景/插画图（900px 压缩 jpg）+ `INDEX.md`（编号、名称、类别、URL、本地文件） |
+| `images/` | 全部锚点/场景/插画图（压缩 jpg）+ `INDEX.md`（编号、名称、类别、URL、本地文件）；`images/narrated/` 为配好旁白文字的绘本页（《小白帆的晚安泊位》4 张） |
 | `scripts/` | `fetch_images.py`：按 `images/INDEX.md` 重新下载/刷新全部图片 |
 
 ---
