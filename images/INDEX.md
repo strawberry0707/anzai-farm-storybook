@@ -6,7 +6,8 @@
 
 | 编号 | 名称 | 类别 | URL | 本地文件 |
 |---|---|---|---|---|
-| 0KgwVQkwVl | 安仔·主形象（十个圆窗表情页）★ | 角色 | https://aka.doubaocdn.com/s/0KgwVQkwVl | 0KgwVQkwVl.jpg |
+| e6YY6jxVPT | 安仔·新主形象（六个圆窗表情页，白T+深灰工装裤）★ 唯一有效 | 角色 | https://aka.doubaocdn.com/s/e6YY6jxVPT | e6YY6jxVPT.jpg |
+| 0KgwVQkwVl | 安仔·旧主形象（已作废，禁止再用） | 角色 | https://aka.doubaocdn.com/s/0KgwVQkwVl | 0KgwVQkwVl.jpg |
 | 8zyaNa4nPA | 大灰狼 | 角色 | https://aka.doubaocdn.com/s/8zyaNa4nPA | 8zyaNa4nPA.jpg |
 | AN9k26rOK0 | 黄鼠狼（黄斜眼） | 角色 | https://aka.doubaocdn.com/s/AN9k26rOK0 | AN9k26rOK0.jpg |
 | ErV9TnZtuG | 大蟒蛇 | 角色 | https://aka.doubaocdn.com/s/ErV9TnZtuG | ErV9TnZtuG.jpg |
