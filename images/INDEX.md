@@ -78,3 +78,19 @@
 | CvfKvrcgBW | 栈桥边遇见小海獭阿帆 | 小白帆篇 | https://aka.doubaocdn.com/s/CvfKvrcgBW | CvfKvrcgBW.jpg |
 | KF0zHPXp1i | 灯笼泊位·夜晚挂灯 | 小白帆篇 | https://aka.doubaocdn.com/s/KF0zHPXp1i | KF0zHPXp1i.jpg |
 | ugYvYU8B4R | 星空下·大灰狼背安仔回家 | 小白帆篇 | https://aka.doubaocdn.com/s/ugYvYU8B4R | ugYvYU8B4R.jpg |
+| 9YbcKNKPtL | 大演习 P1·大喇叭响了 | 安仔农场大演习 | https://aka.doubaocdn.com/s/9YbcKNKPtL | 07-大演习/01-大喇叭响了.jpg |
+| yfRy2nIzQq | 大演习 P2·全员换装 | 安仔农场大演习 | https://aka.doubaocdn.com/s/yfRy2nIzQq | 07-大演习/02-全员换装.jpg |
+| N9ElxZmOZ5 | 大演习 P3·演习规则 | 安仔农场大演习 | https://aka.doubaocdn.com/s/N9ElxZmOZ5 | 07-大演习/03-演习规则.jpg |
+| Dnn3xUkgUo | 大演习 P4·红队和蓝队 | 安仔农场大演习 | https://aka.doubaocdn.com/s/Dnn3xUkgUo | 07-大演习/04-红队和蓝队.jpg |
+| IfupM52ws6 | 大演习 P5·蓝焰起飞 | 安仔农场大演习 | https://aka.doubaocdn.com/s/IfupM52ws6 | 07-大演习/05-蓝焰起飞.jpg |
+| Pgk3aUWvyZ | 大演习 P6·黄斜眼的虚土陷阱 | 安仔农场大演习 | https://aka.doubaocdn.com/s/Pgk3aUWvyZ | 07-大演习/06-黄斜眼的虚土陷阱.jpg |
+| YaUTVwknnb | 大演习 P7·团团的石头墙 | 安仔农场大演习 | https://aka.doubaocdn.com/s/YaUTVwknnb | 07-大演习/07-团团的石头墙.jpg |
+| 4uVyzXnIbU | 大演习 P8·阿帆的海上佯攻 | 安仔农场大演习 | https://aka.doubaocdn.com/s/4uVyzXnIbU | 07-大演习/08-阿帆的海上佯攻.jpg |
+| CRR12IczPA | 大演习 P9·声东击西 | 安仔农场大演习 | https://aka.doubaocdn.com/s/CRR12IczPA | 07-大演习/09-声东击西.jpg |
+| SMwPzbZjJT | 大演习 P10·泥巴小灰狼 | 安仔农场大演习 | https://aka.doubaocdn.com/s/SMwPzbZjJT | 07-大演习/10-泥巴小灰狼.jpg |
+| UTtpX6oqLx | 大演习 P11·啊——旗——！ | 安仔农场大演习 | https://aka.doubaocdn.com/s/UTtpX6oqLx | 07-大演习/11-啊——旗——！.jpg |
+| MG4O8XebyN | 大演习 P12·一起追旗 | 安仔农场大演习 | https://aka.doubaocdn.com/s/MG4O8XebyN | 07-大演习/12-一起追旗.jpg |
+| g9pSNoq1ed | 大演习 P13·旗子插上大露台 | 安仔农场大演习 | https://aka.doubaocdn.com/s/g9pSNoq1ed | 07-大演习/13-旗子插上大露台.jpg |
+| loKkj1WhiI | 大演习 P14·总指挥讲话 | 安仔农场大演习 | https://aka.doubaocdn.com/s/loKkj1WhiI | 07-大演习/14-总指挥讲话.jpg |
+| mVncloOmDd | 大演习 P15·沙滩庆功宴 | 安仔农场大演习 | https://aka.doubaocdn.com/s/mVncloOmDd | 07-大演习/15-沙滩庆功宴.jpg |
+| VZysagzp6W | 大演习 P16·明天还演习 | 安仔农场大演习 | https://aka.doubaocdn.com/s/VZysagzp6W | 07-大演习/16-明天还演习.jpg |
